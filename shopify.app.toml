@@ -1,0 +1,25 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "4e498abe52dbdcac42cd9849db62bdfb"
+application_url = "https://example.com"
+embedded = true
+name = "cart-transform-api"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_products, write_cart_transforms"
+
+[webhooks]
+api_version = "2026-07"
+
+[product.metafields.app.function-configs]
+type = "json"
+name = "Function Configs"
+description = "This is an app metafield for bundle transform api in cart"
+access.admin = "merchant_read_write"
+
+[auth]
+redirect_urls = [ "https://example.com/api/auth" ]
+
+[build]
+automatically_update_urls_on_dev = true
